@@ -1,0 +1,18 @@
+:root{--paper:#f7f7f4;--ink:#111110;--edge:#ff4b1f;--dim:#5f5f59;--line:#cfcfc8;--pad:clamp(20px,6.8vw,120px);--serif:"Newsreader",Georgia,serif}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Host Grotesk","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}:focus-visible{outline:3px solid var(--edge);outline-offset:4px}
+header,main,footer{padding:0 var(--pad)}header{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:76px}.brand{font-size:clamp(20px,5.6vw,26px);font-weight:500;letter-spacing:-.03em;text-decoration:none}.brand b{color:var(--edge);font-weight:500}
+.pill{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500;white-space:nowrap}.pill:hover{background:var(--edge);color:var(--ink)}
+.crumbs{font-size:15px;color:var(--dim);padding-top:24px}h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.022em;text-wrap:balance}h1{font-size:clamp(40px,5vw,78px);line-height:1.02;margin:24px 0;max-width:13em}h2{font-size:clamp(30px,3vw,46px);line-height:1.1;margin:clamp(64px,8vw,110px) 0 24px}h3{font-weight:500;font-size:20px;margin:0 0 6px}p{margin:0 0 14px;max-width:42em}.lead{font-size:clamp(19px,1.5vw,23px);color:var(--dim)}
+.art{display:block;width:100%;height:clamp(260px,52vh,500px);border-radius:22px;margin-top:40px}.items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.items div{border-top:1px solid var(--line);padding-top:16px}.items p{color:var(--dim)}
+.faq{max-width:52em}.faq details{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;padding:18px 0;font-size:21px}.faq p{color:var(--dim)}
+.cta{margin-top:clamp(64px,8vw,110px);padding:clamp(28px,5vw,64px);border-radius:22px;background:var(--ink);color:var(--paper)}.cta h2{margin:0 0 12px}.cta .pill{background:var(--paper);color:var(--ink);margin-top:12px}.cta .pill:hover{background:var(--edge)}
+footer{margin-top:64px;padding-bottom:36px;border-top:1px solid var(--line);font-size:15px;color:var(--dim)}footer nav{display:flex;flex-wrap:wrap;gap:4px 24px;padding:24px 0 8px}footer a{display:inline-block;padding:5px 0}address{font-style:normal}
+@media(max-width:860px){.items{grid-template-columns:minmax(0,1fr)}}
+.fl,.tap,.drift,.lower,.blink,.flow,.spin,.ring,.swing,.flame{animation:fl 3s ease-in-out infinite alternate;animation-play-state:var(--play,running);transform-box:fill-box;transform-origin:center}body.still{--play:paused}@keyframes fl{to{transform:translateY(-6px)}}
+.tap{animation-name:tap;animation-duration:1.4s}@keyframes tap{to{transform:translate(-7px,-7px)}}.drift{animation-name:drift;animation-duration:5s}@keyframes drift{to{transform:translateX(16px)}}
+.lower{animation-name:lower;animation-duration:2.6s}@keyframes lower{to{transform:translateY(104px)}}.blink{animation-name:blink;animation-duration:.9s}@keyframes blink{to{opacity:.15}}
+.flow{stroke-dasharray:9 11;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-20}}.spin{animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+.ring{animation:ring 1.6s ease-out infinite}@keyframes ring{to{transform:scale(2);opacity:0}}.swing{animation-name:swing;animation-duration:.8s;transform-origin:50% 0}@keyframes swing{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.flame{animation-name:flame;animation-duration:.25s;transform-origin:50% 0}@keyframes flame{to{transform:scaleY(1.3)}}
+.flow,.spin,.ring{animation-play-state:var(--play,running)}body.still{--play:paused}
+.pause{margin-top:14px;border:0;cursor:pointer;font:inherit;font-weight:500}
